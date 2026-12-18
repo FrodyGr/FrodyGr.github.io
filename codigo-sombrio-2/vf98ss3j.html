@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Código Sombrío II - Registro</title>
+    <style>
+* { box-sizing: border-box; }
+body {
+    background-color: #080808;
+    color: #c8facc;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 40px 20px;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container {
+    width: 100%;
+    max-width: 860px;
+}
+.intro {
+    background: linear-gradient(145deg, #141414, #0c0c0c);
+    border: 1px solid #262626;
+    padding: 28px 32px;
+    margin-bottom: 28px;
+    border-radius: 10px;
+}
+.level-tag {
+    color: #4aa866;
+    font-size: 0.85em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+h1 {
+    margin: 0 0 14px;
+    color: #80ffaa;
+    font-size: 1.9em;
+    letter-spacing: 1px;
+}
+p {
+    color: #d6f5e3;
+    font-size: 1em;
+    line-height: 1.7;
+    margin: 0 0 12px;
+}
+p:last-child { margin-bottom: 0; }
+em.hint {
+    color: #9be8b5;
+    display: block;
+    margin-top: 12px;
+    font-style: italic;
+}
+.terminal {
+    background-color: #0f0f0f;
+    border: 2px solid #33ff33;
+    padding: 22px;
+    box-shadow: 0 0 14px rgba(51, 255, 51, 0.22);
+    border-radius: 4px;
+}
+.output {
+    white-space: pre-wrap;
+    margin-bottom: 18px;
+    color: #33ff33;
+    line-height: 1.6;
+}
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #000;
+    border: 1px solid #33ff33;
+    color: #33ff33;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1em;
+    outline: none;
+}
+input[type="text"]:focus {
+    box-shadow: 0 0 8px rgba(51, 255, 51, 0.45);
+}
+.message {
+    margin-top: 14px;
+    font-weight: bold;
+    min-height: 1.4em;
+}
+.note {
+    margin-top: 18px;
+    font-size: 0.82em;
+    color: #5b7a64;
+    text-align: center;
+}
+.note a { color: #6ec488; }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="intro">
+        <div class="level-tag">Código Sombrío II · Nodo 57</div>
+        <h1>Sin señal</h1>
+        <p id="txt">…</p>
+        <em class="hint">«Aquí no hay nada que descifrar.»</em>
+    </div>
+    <div class="terminal">
+        <div class="output" id="sig">…</div>
+        <input type="text" id="userInput" placeholder="> Introduce la clave" />
+        <div class="message" id="message"></div>
+    </div>
+    <p class="note"><a href="index.html">Volver al inicio</a></p>
+</div>
+<script>(function(){var _0x704ca1=['\x6d\x65\x73\x73\x61\x67\x65','\x73\x69\x67','\x74\x78\x74','\x6b\x65\x79\x64\x6f\x77\x6e','\x45\x6e\x74\x65\x72','\x23\x33\x33\x66\x66\x33\x33','\x23\x66\x66\x34\x34\x34\x34','\x39\x64\x43\x43\x68\x36\x37\x6b\x33\x67\x3d\x3d','\x70\x63\x57\x4a\x6a\x76\x75\x79\x33\x4d\x65\x63\x50\x69\x6c\x45\x56\x31\x77\x74\x50\x46\x5a\x41\x74\x62\x37\x38\x6c\x34\x50\x7a\x2f\x4f\x76\x62\x77\x7a\x70\x72\x4b\x68\x77\x50\x64\x32\x52\x70\x55\x68\x53\x78\x6f\x4b\x72\x49\x67\x50\x43\x32\x76\x4e\x37\x49\x5a\x53\x73\x58\x48\x67\x6c\x7a\x59\x46\x41\x49\x48\x37\x75\x6e\x6d\x35\x75\x4a\x71\x41\x3d\x3d','\x2f\x38\x33\x55\x32\x4c\x4c\x35\x6a\x49\x57\x54\x5a\x77\x3d\x3d','\x31\x39\x48\x54\x31\x61\x4f\x68\x69\x39\x47\x64\x5a\x47\x70\x58\x52\x30\x38\x34\x4e\x6b\x68\x54\x7a\x75\x7a\x2b\x78\x70\x53\x77\x75\x37\x37\x49\x6b\x57\x64\x38\x66\x30\x42\x51\x4d\x54\x45\x76\x53\x68\x4c\x71\x73\x66\x76\x59\x7a\x4b\x54\x79\x75\x34\x57\x4c\x59\x33\x42\x44\x52\x50\x6e\x30\x4f\x6b\x38\x3d','\x7a\x65\x62\x69\x37\x35\x66\x33\x6c\x35\x53\x64\x66\x33\x64\x58\x44\x77\x38\x30\x61\x46\x42\x47\x74\x61\x32\x67\x6e\x5a\x53\x79\x70\x37\x58\x49\x68\x32\x64\x38\x62\x46\x78\x54\x4d\x43\x51\x38','\x64\x44\x38\x6b\x6e\x5a\x69\x79\x67\x4a\x69\x4d\x59\x6e\x39\x4d\x56\x31\x45\x6f\x4e\x6b\x68\x64\x72\x67\x3d\x3d','\x64\x44\x38\x6d\x6e\x59\x6d\x37\x68\x59\x65\x62\x4b\x33\x46\x4c\x52\x50\x7a\x74\x4e\x51\x38\x58\x34\x61\x4d\x3d','\x53\x48\x41\x2d\x32\x35\x36','\x75\x73\x65\x72\x49\x6e\x70\x75\x74'];for(var _0x7c18c4=0;_0x7c18c4<0x7;_0x7c18c4++){_0x704ca1.push(_0x704ca1.shift());}function _0xb7eeec(){return _0x704ca1;}function _0x0a2fe2(_0x0c6aeb){var _a=_0xb7eeec();return _a[_0x0c6aeb-0x141];}function _0x9a171a(_s){var _0x8cd668=atob(_s),_0xe64485=new Uint8Array(_0x8cd668.length);for(var _i=0;_i<_0x8cd668.length;_i++){_0xe64485[_i]=(_0x8cd668.charCodeAt(_i)^((0x96+_i*0xd)&0xff))&0xff;}return new TextDecoder('\x75\x74\x66\x2d\x38').decode(_0xe64485);}function _0x4dc361(_x){return _x?(_x.length*7+13):0;}function _0xd5872e(){return ['\x63\x75\x65\x72\x76\x6f','\x73\x6f\x6d\x62\x72\x61','\x65\x63\x68\x6f'].reverse().join('-');}void(_0x4dc361(_0xd5872e()));async function _h(_v){var _e=new TextEncoder().encode(_0x9a171a(_0x0a2fe2(0x141))+_v);var _d=await crypto.subtle.digest(_0x0a2fe2(0x148),_e);return Array.from(new Uint8Array(_d)).map(function(_b){return _b.toString(16).padStart(2,'0');}).join('');}
+var _inp=document.getElementById(_0x0a2fe2(0x149));
+var _msg=document.getElementById(_0x0a2fe2(0x14a));
+var _out=document.getElementById(_0x0a2fe2(0x14b));
+var _txt=document.getElementById(_0x0a2fe2(0x14c));
+_txt.textContent=_0x9a171a(_0x0a2fe2(0x144));
+_out.textContent=_0x9a171a(_0x0a2fe2(0x145));
+_inp.addEventListener(_0x0a2fe2(0x14d),function(_e){
+  if(_e.key===_0x0a2fe2(0x14e)){
+    var _v=_inp.value.trim().toLowerCase();
+    _h(_v).then(function(_x){
+      if(_x===_0x9a171a(_0x0a2fe2(0x142))){
+        _msg.textContent=_0x9a171a(_0x0a2fe2(0x146));
+        _msg.style.color=_0x0a2fe2(0x14f);
+        setTimeout(function(){window.location.href=_0x9a171a(_0x0a2fe2(0x143));},1100);
+      }else{
+        _msg.textContent=_0x9a171a(_0x0a2fe2(0x147));
+        _msg.style.color=_0x0a2fe2(0x150);
+      }
+    });
+  }
+});
+})();</script>
+</body>
+</html>

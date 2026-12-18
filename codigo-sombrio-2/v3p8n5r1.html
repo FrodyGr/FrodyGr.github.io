@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Código Sombrío II - Nivel 3</title>
+    <style>
+* { box-sizing: border-box; }
+body {
+    background-color: #080808;
+    color: #c8facc;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 40px 20px;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container {
+    width: 100%;
+    max-width: 860px;
+}
+.intro {
+    background: linear-gradient(145deg, #141414, #0c0c0c);
+    border: 1px solid #262626;
+    padding: 28px 32px;
+    margin-bottom: 28px;
+    border-radius: 10px;
+}
+.level-tag {
+    color: #4aa866;
+    font-size: 0.85em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+h1 {
+    margin: 0 0 14px;
+    color: #80ffaa;
+    font-size: 1.9em;
+    letter-spacing: 1px;
+}
+p {
+    color: #d6f5e3;
+    font-size: 1em;
+    line-height: 1.7;
+    margin: 0 0 12px;
+}
+p:last-child { margin-bottom: 0; }
+em.hint {
+    color: #9be8b5;
+    display: block;
+    margin-top: 12px;
+    font-style: italic;
+}
+.terminal {
+    background-color: #0f0f0f;
+    border: 2px solid #33ff33;
+    padding: 22px;
+    box-shadow: 0 0 14px rgba(51, 255, 51, 0.22);
+    border-radius: 4px;
+}
+.output {
+    white-space: pre-wrap;
+    margin-bottom: 18px;
+    color: #33ff33;
+    line-height: 1.6;
+}
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #000;
+    border: 1px solid #33ff33;
+    color: #33ff33;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1em;
+    outline: none;
+}
+input[type="text"]:focus {
+    box-shadow: 0 0 8px rgba(51, 255, 51, 0.45);
+}
+.message {
+    margin-top: 14px;
+    font-weight: bold;
+    min-height: 1.4em;
+}
+.note {
+    margin-top: 18px;
+    font-size: 0.82em;
+    color: #5b7a64;
+    text-align: center;
+}
+.note a { color: #6ec488; }
+
+.noise{color:#1f3d26;font-size:.82em;line-height:1.4;user-select:none;word-break:break-all;margin-bottom:16px;padding:14px;background:#050505;border:1px solid #16291a;}
+.print-only{display:none;}
+@media print{
+  body{background:#fff;color:#000;padding:24px;}
+  .screen-only{display:none !important;}
+  .print-only{display:block !important;border:2px solid #000;padding:28px;font-family:Georgia,serif;}
+  .print-only h2{margin:0 0 14px;font-size:1.4em;border-bottom:1px solid #000;padding-bottom:8px;}
+  .print-only p{color:#000;font-size:1.1em;}
+  .pkey{font-family:'Courier New',monospace;font-size:1.5em !important;font-weight:bold;margin-top:20px;letter-spacing:2px;}
+}
+</style>
+</head>
+<body>
+<div class="container screen-only">
+    <div class="intro">
+        <div class="level-tag">Código Sombrío II · Nivel 3 de 6</div>
+        <h1>La hoja en blanco</h1>
+        <p>El monitor se ha llenado de estática. Por más que mires el cristal, aquí solo hay ruido oscuro.</p>
+        <em class="hint">«En la pantalla todo arde en negro. Algunas verdades solo sobreviven en el papel.»</em>
+    </div>
+    <div class="terminal">
+        <div class="noise">01011001 11001010 10101100 00110110 11100010 01010101 10011100 01101001 10101010 11000011 00111100 10110100 01001011 11101110 00010011 10100111 01101100 10010101 11010010 00101101 10111000 01000111 11110000 00001111 10101110 01010001 11001100 00110011 10110011 01001100</div>
+        <input type="text" id="userInput" placeholder="> Escribe la palabra del documento" autofocus />
+        <div class="message" id="message"></div>
+    </div>
+    <p class="note"><a href="../index.html">Volver al portfolio</a></p>
+</div>
+<div class="print-only" id="psec"></div>
+<script>(function(){var _0x176a45=['\x2f\x62\x43\x76\x5a\x68\x59\x4f\x54\x52\x62\x6d\x74\x4e\x48\x50\x31\x62\x79\x30\x6a\x6f\x4f\x64\x4b\x58\x68\x4d\x45\x45\x73\x76\x4a\x61\x66\x51\x44\x61\x76\x32\x78\x4e\x62\x65\x34\x76\x6d\x32\x67\x58\x56\x6f\x65\x45\x59\x55\x49\x47\x34\x32\x41\x51\x66\x6a\x2f\x66\x44\x47\x6c\x71\x43\x2f\x73\x49\x58\x58\x63\x58\x38\x2b\x54\x31\x63\x6d\x4a\x7a\x49\x4a\x46\x2f\x4c\x38\x6a\x67\x3d\x3d','\x53\x48\x41\x2d\x32\x35\x36','\x75\x73\x65\x72\x49\x6e\x70\x75\x74','\x6d\x65\x73\x73\x61\x67\x65','\x70\x73\x65\x63','\x68\x32','\x70','\x70\x6b\x65\x79','\x6b\x65\x79\x64\x6f\x77\x6e','\x45\x6e\x74\x65\x72','\x23\x33\x33\x66\x66\x33\x33','\x23\x66\x66\x34\x34\x34\x34','\x66\x46\x38\x4c\x66\x44\x31\x54\x56\x77\x3d\x3d','\x66\x52\x30\x49\x49\x47\x4e\x52\x58\x30\x36\x78\x6f\x73\x44\x49\x6a\x66\x33\x74\x30\x59\x76\x4d\x50\x58\x63\x51\x41\x56\x6c\x2b\x59\x77\x64\x41\x48\x62\x6d\x68\x6b\x64\x4f\x4e\x71\x75\x2b\x45\x77\x54\x4e\x6f\x4b\x68\x39\x57\x64\x69\x74\x75\x44\x6b\x32\x78\x75\x76\x33\x4e\x31\x66\x66\x70\x37\x49\x6e\x43\x4e\x6e\x56\x2f\x54\x67\x39\x31\x4d\x77\x3d\x3d','\x61\x78\x70\x62\x64\x43\x52\x5a\x46\x30\x36\x70\x2f\x4e\x58\x44\x31\x77\x3d\x3d','\x58\x6e\x35\x36\x44\x68\x6f\x32\x49\x6c\x72\x44\x30\x66\x4c\x74\x39\x34\x6d\x47\x71\x36\x6d\x31\x53\x6c\x64\x6e\x66\x78\x32\x6f\x31\x2f\x42\x52\x4f\x38\x65\x34\x35\x75\x66\x36\x6e\x6f\x2b\x70','\x54\x45\x55\x5a\x49\x79\x41\x55\x72\x74\x76\x30\x74\x4e\x66\x48\x33\x71\x61\x78\x6a\x63\x2b\x5a\x65\x6d\x4a\x4d\x48\x42\x30\x6d\x4f\x41\x4d\x44\x48\x2f\x6a\x73\x77\x4a\x4c\x4d\x72\x62\x71\x48\x67\x53\x42\x6f\x64\x67\x64\x5a\x4a\x43\x41\x6f\x43\x52\x2f\x6e\x72\x2f\x72\x63\x30\x37\x47\x78\x2f\x59\x36\x53\x4a\x48\x31\x2f\x43\x30\x67\x6b\x50\x43\x73\x4e\x46\x65\x72\x79\x6a\x67\x3d\x3d','\x57\x6b\x49\x5a\x4e\x6a\x49\x51\x43\x42\x61\x6e\x2b\x73\x36\x4f\x33\x72\x43\x38\x6b\x5a\x75\x5a\x5a\x7a\x5a\x50\x58\x30\x35\x71\x4a\x36\x66\x63\x42\x75\x37\x30\x77\x4d\x47\x66\x6f\x72\x79\x42\x67\x57\x39\x2b\x4f\x6b\x6c\x64\x59\x53\x73\x33\x53\x41\x66\x33\x35\x76\x6a\x47\x6d\x41\x3d\x3d','\x54\x32\x31\x31\x42\x78\x45\x79\x4c\x46\x72\x45\x32\x4f\x44\x34\x2f\x76\x4c\x31\x74\x71\x61\x79\x58\x56\x63\x3d','\x2f\x62\x43\x74\x5a\x68\x6f\x4f\x44\x68\x62\x79\x35\x38\x36\x4f\x33\x71\x62\x31\x6b\x6f\x36\x4d\x62\x48\x6f\x44\x51\x31\x68\x71\x4e\x41\x73\x66\x44\x65\x37\x71\x30\x39\x4f\x66\x71\x62\x58\x47\x67\x57\x46\x2b\x62\x6c\x56\x62\x62\x32\x34\x61\x48\x68\x54\x73\x39\x66\x33\x48\x30\x71\x7a\x2b\x38\x38\x51\x3d'];for(var _0x693787=0;_0x693787<0xc;_0x693787++){_0x176a45.push(_0x176a45.shift());}function _0x628c5d(){return _0x176a45;}function _0xf2813c(_0xf25c1a){var _a=_0x628c5d();return _a[_0xf25c1a-0x16b];}function _0x4f90d8(_s){var _0x0884b2=atob(_s),_0xf58435=new Uint8Array(_0x0884b2.length);for(var _i=0;_i<_0x0884b2.length;_i++){_0xf58435[_i]=(_0x0884b2.charCodeAt(_i)^((0x1f+_i*0xd)&0xff))&0xff;}return new TextDecoder('\x75\x74\x66\x2d\x38').decode(_0xf58435);}function _0x752d03(_x){return _x?(_x.length*7+13):0;}function _0xa45860(){return ['\x63\x75\x65\x72\x76\x6f','\x73\x6f\x6d\x62\x72\x61','\x65\x63\x68\x6f'].reverse().join('-');}void(_0x752d03(_0xa45860()));async function _h(_v){var _e=new TextEncoder().encode(_0x4f90d8(_0xf2813c(0x16b))+_v);var _d=await crypto.subtle.digest(_0xf2813c(0x174),_e);return Array.from(new Uint8Array(_d)).map(function(_b){return _b.toString(16).padStart(2,'0');}).join('');}
+var _inp=document.getElementById(_0xf2813c(0x175));
+var _msg=document.getElementById(_0xf2813c(0x176));
+var _ps=document.getElementById(_0xf2813c(0x177));
+var _h2=document.createElement(_0xf2813c(0x178));
+_h2.textContent=_0x4f90d8(_0xf2813c(0x16e));
+var _p1=document.createElement(_0xf2813c(0x179));_p1.textContent=_0x4f90d8(_0xf2813c(0x16f));
+var _p2=document.createElement(_0xf2813c(0x179));_p2.textContent=_0x4f90d8(_0xf2813c(0x170));
+var _p3=document.createElement(_0xf2813c(0x179));_p3.className=_0xf2813c(0x17a);_p3.textContent=_0x4f90d8(_0xf2813c(0x171));
+_ps.appendChild(_h2);_ps.appendChild(_p1);_ps.appendChild(_p2);_ps.appendChild(_p3);
+_inp.addEventListener(_0xf2813c(0x17b),function(_e){
+  if(_e.key===_0xf2813c(0x17c)){
+    var _v=_inp.value.trim().toLowerCase();
+    _h(_v).then(function(_x){
+      if(_x===_0x4f90d8(_0xf2813c(0x16c))){
+        _msg.textContent=_0x4f90d8(_0xf2813c(0x172));
+        _msg.style.color=_0xf2813c(0x17d);
+        setTimeout(function(){window.location.href=_0x4f90d8(_0xf2813c(0x16d));},1100);
+      }else{
+        _msg.textContent=_0x4f90d8(_0xf2813c(0x173));
+        _msg.style.color=_0xf2813c(0x17e);
+      }
+    });
+  }
+});
+})();</script>
+</body>
+</html>
