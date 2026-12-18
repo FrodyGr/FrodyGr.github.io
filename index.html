@@ -1,1285 +1,336 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carlos Expósito — Senior Full Stack Developer & Perito Informático</title>
-    <meta name="description"
-        content="Portafolio profesional de Carlos Expósito. Senior Full Stack Developer especializado en Java, Spring Boot, Cloud y Perito Informático Forense Colegiado nº 03624.">
+    <title>Carlos Expósito · Desarrollador de software y perito informático</title>
+    <meta name="description" content="Soy Carlos Expósito, desarrollador de software en Barcelona, perito informático colegiado y autor de tres libros de Java. Aquí tienes mi experiencia, mis proyectos y cómo contactarme.">
     <meta name="author" content="Carlos Expósito">
+
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Carlos Expósito — Senior Full Stack Developer & Perito Informático">
-    <meta property="og:description"
-        content="Arquitecturas backend escalables, microservicios cloud, desarrollo web corporativo y peritaje informático forense.">
+    <meta property="og:title" content="Carlos Expósito · Desarrollador de software y perito informático">
+    <meta property="og:description" content="Desarrollador backend (Java y Spring Boot), perito informático colegiado y autor de la trilogía de Java en Amazon.">
     <meta property="og:image" content="foto.jpeg">
-    <link rel="icon" type="image/svg+xml"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
-    
-    <!-- Fuentes Google: Inter & Fira Code -->
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%231d1c1a'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23fbfaf7'>CE</text></svg>">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-    
-    <!-- Font Awesome Icons -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    
-    <!-- Estilos Principales -->
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 
-    <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Carlos Expósito",
-      "jobTitle": "Senior Full Stack Developer & Perito Judicial Informático",
-      "url": "https://frodygr.github.io/",
-      "sameAs": [
-        "https://www.linkedin.com/in/carlos-exposito-ceballo",
-        "https://github.com/FrodyGr",
-        "https://ceanalisisdigital.es"
-      ],
-      "email": "carlos.cjec@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Barcelona",
-        "addressCountry": "ES"
-      }
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Carlos Expósito Ceballo",
+        "jobTitle": "Product Owner & Tech Lead",
+        "worksFor": { "@type": "Organization", "name": "Talent-C" },
+        "email": "carlos.cjec@gmail.com",
+        "sameAs": [
+            "https://www.linkedin.com/in/carlos-exposito-ceballo",
+            "https://github.com/FrodyGr",
+            "https://ceanalisisdigital.es"
+        ],
+        "address": { "@type": "PostalAddress", "addressLocality": "Barcelona", "addressCountry": "ES" }
     }
     </script>
 </head>
-
 <body>
-    <!-- Cursor glow ambiental sutil -->
-    <div class="cursor-glow" id="cursorGlow"></div>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <!-- Header & Barra de Navegación Sticky -->
-    <header class="site-header" id="siteHeader">
-        <div class="container">
-            <a href="#" class="brand" aria-label="Inicio Carlos Expósito">
-                <div class="brand-badge">CE</div>
-                <div class="brand-name">
-                    <span>Carlos Expósito</span>
-                    <span class="brand-title">Senior Full Stack</span>
-                </div>
-            </a>
-
-            <nav class="nav-links" aria-label="Navegación principal">
-                <a href="#services" class="nav-link">Servicios</a>
-
-                <!-- Dropdown Proyectos -->
-                <div class="nav-dropdown">
-                    <a href="#projects" class="nav-link nav-dropdown-trigger">
-                        <span>Proyectos</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </a>
-                    <div class="nav-dropdown-menu">
-                        <a href="#books" class="dropdown-item">
-                            <div class="dropdown-item-icon books"><i class="fas fa-book"></i></div>
-                            <div class="dropdown-item-info">
-                                <span class="dropdown-item-title">Libros Publicados</span>
-                                <span class="dropdown-item-desc">Trilogía Java en Amazon</span>
-                            </div>
-                        </a>
-                        <a href="#clients" class="dropdown-item">
-                            <div class="dropdown-item-icon clients"><i class="fas fa-globe"></i></div>
-                            <div class="dropdown-item-info">
-                                <span class="dropdown-item-title">Webs & Clientes</span>
-                                <span class="dropdown-item-desc">Despachos, logística e industria</span>
-                            </div>
-                        </a>
-                        <a href="#opensource" class="dropdown-item">
-                            <div class="dropdown-item-icon opensource"><i class="fas fa-code-branch"></i></div>
-                            <div class="dropdown-item-info">
-                                <span class="dropdown-item-title">Open Source Java</span>
-                                <span class="dropdown-item-desc">Librerías de alta concurrencia</span>
-                            </div>
-                        </a>
-                        <a href="#apps" class="dropdown-item">
-                            <div class="dropdown-item-icon apps"><i class="fas fa-brain"></i></div>
-                            <div class="dropdown-item-info">
-                                <span class="dropdown-item-title">IA & Aplicaciones</span>
-                                <span class="dropdown-item-desc">Demos interactivas y 3D</span>
-                            </div>
-                        </a>
-                        <div class="dropdown-divider"></div>
-                        <a href="playground/index.html" class="dropdown-item">
-                            <div class="dropdown-item-icon labs"><i class="fas fa-flask"></i></div>
-                            <div class="dropdown-item-info">
-                                <span class="dropdown-item-title">Labs Live (Playground)</span>
-                                <span class="dropdown-item-desc">Simulador interactivo en vivo</span>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-
-                <a href="#experience" class="nav-link">Trayectoria</a>
-                <a href="#about" class="nav-link">Sobre Mí</a>
-                <a href="#contact" class="nav-link">Contacto</a>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a href="#" class="brand">Carlos Expósito</a>
+            <nav aria-label="Principal">
+                <a href="#experiencia">Experiencia</a>
+                <a href="#libros">Libros</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#contacto">Contacto</a>
             </nav>
-
-            <div class="nav-actions">
-                <a href="#contact" class="btn-header-cta">
-                    <i class="fas fa-paper-plane"></i> Hablemos
-                </a>
-                <button class="hamburger" id="hamburgerBtn" aria-label="Abrir Menú">
-                    <span></span><span></span><span></span>
-                </button>
-            </div>
         </div>
     </header>
 
-    <!-- Menú Móvil Desplegable -->
-    <div class="mobile-menu" id="mobileMenu">
-        <a href="#services" class="mobile-nav-link">Servicios</a>
-        <a href="#books" class="mobile-nav-link"><i class="fas fa-book"></i> Libros en Amazon</a>
-        <a href="#clients" class="mobile-nav-link"><i class="fas fa-globe"></i> Webs & Clientes</a>
-        <a href="#opensource" class="mobile-nav-link"><i class="fas fa-code-branch"></i> Open Source Java</a>
-        <a href="#apps" class="mobile-nav-link"><i class="fas fa-brain"></i> IA & Aplicaciones</a>
-        <a href="playground/index.html" class="mobile-nav-link"><i class="fas fa-flask"></i> Labs Live (Simulador)</a>
-        <a href="#experience" class="mobile-nav-link">Trayectoria</a>
-        <a href="#about" class="mobile-nav-link">Sobre Mí</a>
-        <a href="#contact" class="mobile-nav-link">Contacto</a>
-    </div>
+    <main id="contenido" class="wrap">
 
-    <main id="mainContent">
+        <!-- Presentación -->
+        <section class="intro">
+            <img src="foto.jpeg" alt="Foto de Carlos Expósito" class="avatar" width="112" height="112">
+            <div>
+                <h1>Hola, soy Carlos.</h1>
+                <p class="lead">
+                    Soy desarrollador de software y vivo en Barcelona. Me muevo en todo el stack,
+                    aunque donde más disfruto es en el backend: trabajo sobre todo con
+                    <strong>Java y Spring Boot</strong>, diseñando APIs, microservicios y bases de datos
+                    que tienen que funcionar bien en producción.
+                </p>
+                <p>
+                    Empecé a programar con 14 años haciendo páginas en PHP y me dedico a ello profesionalmente
+                    desde 2016. He trabajado en automatización logística, energía y ciberseguridad, y he liderado
+                    equipos de hasta seis personas. Ahora mismo soy Product Owner y Tech Lead en Talent-C.
+                </p>
+                <p>
+                    Además soy <strong>perito informático colegiado</strong> (nº 03624) y he escrito
+                    <a href="#libros">tres libros sobre Java</a>.
+                </p>
+                <ul class="quick-links">
+                    <li><a href="mailto:carlos.cjec@gmail.com">carlos.cjec@gmail.com</a></li>
+                    <li><a href="https://www.linkedin.com/in/carlos-exposito-ceballo" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="https://github.com/FrodyGr" target="_blank" rel="noopener">GitHub</a></li>
+                </ul>
+            </div>
+        </section>
 
-        <!-- ========== HERO SECTION (BENTO GRID) ========== -->
-        <section class="hero-section" id="hero">
-            <div class="container">
-                <div class="hero-bento">
-                    
-                    <!-- Tarjeta Principal Hero -->
-                    <div class="hero-main-card">
-                        <div class="availability-badge">
-                            <span class="pulse-dot"></span>
-                            <span>Disponible para proyectos y consultoría</span>
-                        </div>
-                        <h1 class="hero-title">
-                            Soluciones digitales <span class="gradient-text">escalables, robustas y seguras.</span>
-                        </h1>
-                        <p class="hero-subtitle">
-                            Soy <strong>Carlos Expósito</strong>, desarrollador con +8 años de experiencia especializado en arquitecturas backend de alta concurrencia (<strong>Java 21 / Spring Boot</strong>), despliegues cloud en <strong>AWS/GCP</strong>, desarrollo de plataformas web para clientes y <strong>peritaje informático judicial</strong>.
-                        </p>
-                        <div class="hero-actions">
-                            <a href="#projects" class="btn-primary">
-                                <i class="fas fa-layer-group"></i> Explorar Proyectos
-                            </a>
-                            <a href="#contact" class="btn-secondary">
-                                <i class="fas fa-envelope"></i> Contactar
-                            </a>
-                            <a href="https://github.com/FrodyGr" target="_blank" rel="noopener" class="btn-secondary">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Tarjeta Perfil Hero -->
-                    <div class="hero-profile-card">
-                        <div class="profile-avatar-wrapper">
-                            <img src="foto.jpeg" alt="Carlos Expósito" class="profile-avatar">
-                            <div class="profile-badge" title="Barcelona, España">
-                                <i class="fas fa-check"></i>
-                            </div>
-                        </div>
-                        <h2 class="profile-name">Carlos Expósito</h2>
-                        <div class="profile-role">Software Architect & Full Stack</div>
-                        <div class="profile-location">
-                            <i class="fas fa-map-marker-alt"></i> Barcelona, España (Remoto)
-                        </div>
-                        <div class="profile-socials">
-                            <a href="https://github.com/FrodyGr" target="_blank" rel="noopener" class="social-icon-btn" aria-label="GitHub">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://www.linkedin.com/in/carlos-exposito-ceballo" target="_blank" rel="noopener" class="social-icon-btn" aria-label="LinkedIn">
-                                <i class="fab fa-linkedin-in"></i>
-                            </a>
-                            <a href="mailto:carlos.cjec@gmail.com" class="social-icon-btn" aria-label="Email">
-                                <i class="fas fa-envelope"></i>
-                            </a>
-                            <a href="https://frodygr.itch.io/" target="_blank" rel="noopener" class="social-icon-btn" aria-label="itch.io">
-                                <i class="fab fa-itch-io"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- 4 Tarjetas de Métricas / Autoridad -->
-                    <div class="hero-stats-row">
-                        <div class="stat-card">
-                            <div class="stat-icon blue">
-                                <i class="fas fa-briefcase"></i>
-                            </div>
-                            <div>
-                                <div class="stat-number">+8 Años</div>
-                                <div class="stat-label">Experiencia profesional</div>
-                            </div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-icon purple">
-                                <i class="fas fa-cube"></i>
-                            </div>
-                            <div>
-                                <div class="stat-number">7 Libs</div>
-                                <div class="stat-label">Open Source Java</div>
-                            </div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-icon emerald">
-                                <i class="fas fa-shield-alt"></i>
-                            </div>
-                            <div>
-                                <div class="stat-number">Nº 03624</div>
-                                <div class="stat-label">Perito Informático Colegiado</div>
-                            </div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-icon amber">
-                                <i class="fas fa-globe-americas"></i>
-                            </div>
-                            <div>
-                                <div class="stat-number">+30 Países</div>
-                                <div class="stat-label">Software implementado</div>
-                            </div>
-                        </div>
-                    </div>
-
+        <!-- Qué hago -->
+        <section class="block">
+            <h2>En qué puedo ayudarte</h2>
+            <div class="three-col">
+                <div>
+                    <h3>Backend y cloud</h3>
+                    <p>Microservicios, APIs y bases de datos con Java y Spring Boot, desplegados en AWS o Google Cloud.
+                        También ayudo a equipos a ordenar su CI/CD y la calidad del código.</p>
+                </div>
+                <div>
+                    <h3>Webs para empresas</h3>
+                    <p>Webs corporativas rápidas, que se vean bien en el móvil y que aparezcan en Google.
+                        Algunas están <a href="#webs">más abajo</a>.</p>
+                </div>
+                <div>
+                    <h3>Peritaje informático</h3>
+                    <p>Análisis de evidencias digitales (WhatsApp, correos, ciberdelitos, casos laborales),
+                        informe pericial y ratificación en juicio. Lo llevo desde
+                        <a href="https://ceanalisisdigital.es" target="_blank" rel="noopener">CE Análisis Digital</a>.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ========== SERVICIOS ========== -->
-        <section class="section" id="services">
-            <div class="container">
-                <div class="section-header">
-                    <div class="section-pill">
-                        <i class="fas fa-laptop-code"></i> Especialidades
-                    </div>
-                    <h2 class="section-title">¿Qué problemas resuelvo para ti?</h2>
-                    <p class="section-description">
-                        Combino una sólida ingeniería backend con desarrollo frontend moderno y garantías de seguridad jurídica y técnica.
-                    </p>
-                </div>
+        <!-- Experiencia -->
+        <section id="experiencia" class="block">
+            <h2>Experiencia</h2>
 
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-server"></i>
-                        </div>
-                        <h3>Arquitectura Backend & Cloud</h3>
-                        <p>
-                            Diseño de microservicios resilientes, APIs de baja latencia y bases de datos escalables con Java 21, Spring Boot y despliegues en AWS y Google Cloud.
-                        </p>
-                        <ul class="service-features">
-                            <li><i class="fas fa-check"></i> Java 21+ & Spring Boot 3</li>
-                            <li><i class="fas fa-check"></i> AWS, Docker & Kubernetes</li>
-                            <li><i class="fas fa-check"></i> Concurrencia (Virtual Threads / Loom)</li>
-                            <li><i class="fas fa-check"></i> CI/CD y Calidad con SonarQube</li>
-                        </ul>
+            <ol class="jobs">
+                <li class="job">
+                    <p class="job-date">2026 — hoy</p>
+                    <div>
+                        <h3>Product Owner y Tech Lead <span class="at">· Talent-C</span></h3>
+                        <p>Combino los dos papeles: decido qué se construye y en qué orden junto a negocio,
+                            y lidero técnicamente al equipo que lo desarrolla.</p>
                     </div>
+                </li>
 
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-window-restore"></i>
-                        </div>
-                        <h3>Desarrollo Web & Plataformas</h3>
-                        <p>
-                            Creación de sitios web corporativos y herramientas para empresas. Interfaces rápidas, diseño responsive adaptable a móviles y optimización SEO para captar clientes.
-                        </p>
-                        <ul class="service-features">
-                            <li><i class="fas fa-check"></i> Webs corporativas de alta conversión</li>
-                            <li><i class="fas fa-check"></i> JavaScript / TypeScript & React</li>
-                            <li><i class="fas fa-check"></i> Rendimiento óptimo (Core Web Vitals)</li>
-                            <li><i class="fas fa-check"></i> Posicionamiento SEO técnico y local</li>
-                        </ul>
+                <li class="job">
+                    <p class="job-date">2025 — 2026</p>
+                    <div>
+                        <h3>Senior Software Developer <span class="at">· UST España &amp; Latam</span></h3>
+                        <p>Desarrollo de aplicaciones empresariales con Java, Spring Boot y microservicios
+                            sobre AWS, dentro de equipos internacionales. En remoto.</p>
                     </div>
+                </li>
 
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-balance-scale"></i>
-                        </div>
-                        <h3>Peritaje Forense & Ciberseguridad</h3>
-                        <p>
-                            Análisis forense de evidencias digitales, extracción e informe pericial de mensajería (WhatsApp), análisis de ciberdelitos e investigaciones laborales válidas ante tribunales.
-                        </p>
-                        <ul class="service-features">
-                            <li><i class="fas fa-check"></i> Perito Colegiado Oficial nº 03624</li>
-                            <li><i class="fas fa-check"></i> Cadena de custodia norma ISO 27037</li>
-                            <li><i class="fas fa-check"></i> Dictámenes periciales inatacables</li>
-                            <li><i class="fas fa-check"></i> Ratificación y defensa en juicio</li>
-                        </ul>
+                <li class="job">
+                    <p class="job-date">2023 — 2025</p>
+                    <div>
+                        <h3>Tech Lead <span class="at">· S2 Grupo</span></h3>
+                        <p>Lideré un equipo de seis personas en proyectos de ciberseguridad. Además de programar,
+                            me ocupaba de las decisiones de arquitectura, la estrategia de tests y CI/CD,
+                            las incidencias de nivel 2 y 3 y la formación a clientes.</p>
+                        <p class="stack">Spring Boot, Spring Security, PostgreSQL, Elasticsearch, Jenkins, SonarQube, arquitectura hexagonal</p>
                     </div>
-                </div>
+                </li>
+
+                <li class="job">
+                    <p class="job-date">2023</p>
+                    <div>
+                        <h3>Tech Lead <span class="at">· Selectra</span></h3>
+                        <p>Liderazgo técnico en proyectos para el sector energético, coordinando con perfiles técnicos y de negocio.</p>
+                        <p class="stack">Java, Oracle, PostgreSQL</p>
+                    </div>
+                </li>
+
+                <li class="job">
+                    <p class="job-date">2020 — 2023</p>
+                    <div>
+                        <h3>Analista sénior <span class="at">· Dematic</span></h3>
+                        <p>Análisis y desarrollo del software que controla almacenes automatizados,
+                            trabajando con equipos de varios países.</p>
+                        <p class="stack">Java, Spring Boot, JPA, Oracle</p>
+                    </div>
+                </li>
+
+                <li class="job">
+                    <p class="job-date">2017 — 2020</p>
+                    <div>
+                        <h3>Software System Engineer <span class="at">· KNAPP</span></h3>
+                        <p>Instalaba y adaptaba software logístico directamente en las instalaciones de los
+                            clientes. Proyectos en más de 30 países, en coordinación con los equipos de Austria.</p>
+                        <p class="stack">Java, Spring Boot, Oracle, Unix, Bash</p>
+                    </div>
+                </li>
+
+                <li class="job">
+                    <p class="job-date">2016 — 2017</p>
+                    <div>
+                        <h3>Programador <span class="at">· Prakmatic</span></h3>
+                        <p>Desarrollo web y tareas de DevOps para Telefónica, trabajando con Scrum.</p>
+                        <p class="stack">PHP, JavaScript, MySQL</p>
+                    </div>
+                </li>
+
+                <li class="job">
+                    <p class="job-date">2014 — 2015</p>
+                    <div>
+                        <h3>Técnico IT <span class="at">· ANSON (grupo MICROMA)</span></h3>
+                        <p>Soporte técnico, hardware y formación a clientes. Mi primer trabajo en el sector.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Libros -->
+        <section id="libros" class="block">
+            <h2>Libros</h2>
+            <p class="section-note">Una trilogía sobre Java que va de cero hasta sistemas distribuidos. Están en Amazon.</p>
+
+            <ul class="books">
+                <li class="book">
+                    <a href="https://www.amazon.es/Java-POP-Programaci%C3%B3n-Orientada-Principiantes/dp/B0H7RM4TQB" target="_blank" rel="noopener">
+                        <img src="assets/images/libro-java-pop.jpg" alt="Portada de Java POP" loading="lazy">
+                    </a>
+                    <h3>Java POP</h3>
+                    <p class="book-sub">Programación Orientada a Principiantes</p>
+                    <p>Para aprender a programar en Java desde cero: sintaxis moderna, clases, colecciones y buenas costumbres.</p>
+                    <a href="https://www.amazon.es/Java-POP-Programaci%C3%B3n-Orientada-Principiantes/dp/B0H7RM4TQB" target="_blank" rel="noopener">Ver en Amazon</a>
+                </li>
+                <li class="book">
+                    <a href="https://www.amazon.es/gp/product/B0H8D56PM1" target="_blank" rel="noopener">
+                        <img src="assets/images/libro-java-poa.jpg" alt="Portada de Java POA" loading="lazy">
+                    </a>
+                    <h3>Java POA</h3>
+                    <p class="book-sub">Programación Orientada a Avanzados</p>
+                    <p>Concurrencia, cómo funciona la JVM por dentro, Virtual Threads y rendimiento en microservicios.</p>
+                    <a href="https://www.amazon.es/gp/product/B0H8D56PM1" target="_blank" rel="noopener">Ver en Amazon</a>
+                </li>
+                <li class="book">
+                    <a href="https://www.amazon.es/gp/product/B0H8JSP11F" target="_blank" rel="noopener">
+                        <img src="assets/images/libro-java-poe.jpg" alt="Portada de Java POE" loading="lazy">
+                    </a>
+                    <h3>Java POE</h3>
+                    <p class="book-sub">Programación Orientada a Expertos</p>
+                    <p>Sistemas distribuidos, baja latencia, criptografía aplicada, resiliencia y seguridad en producción.</p>
+                    <a href="https://www.amazon.es/gp/product/B0H8JSP11F" target="_blank" rel="noopener">Ver en Amazon</a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Proyectos -->
+        <section id="proyectos" class="block">
+            <h2>Proyectos</h2>
+
+            <h3 class="subhead">Librerías open source para Java</h3>
+            <p class="section-note small">Problemas que me he encontrado trabajando y que he resuelto en forma de librería.
+                Varias se pueden probar en el <a href="playground/index.html">playground</a>.</p>
+            <ul class="repo-list">
+                <li><a href="https://github.com/FrodyGr/scopeflow" target="_blank" rel="noopener">ScopeFlow</a> — mantiene el contexto (MDC, trazas) cuando el trabajo salta entre hilos, también con Virtual Threads. Publicada en <a href="https://central.sonatype.com/artifact/io.github.frodygr/scopeflow-core" target="_blank" rel="noopener">Maven Central</a>.</li>
+                <li><a href="https://github.com/FrodyGr/Fuse" target="_blank" rel="noopener">Fuse</a> — circuit breaker para microservicios, sin dependencias y en menos de 20 KB. <a href="playground/index.html#fuse">Probar</a></li>
+                <li><a href="https://github.com/FrodyGr/OpenAPIGuard" target="_blank" rel="noopener">OpenAPIGuard</a> — revisa especificaciones OpenAPI en busca de fallos de seguridad (OWASP Top 10) y genera informes para el pipeline de CI. Publicada en <a href="https://central.sonatype.com/artifact/io.github.frodygr/openapiguard-junit5" target="_blank" rel="noopener">Maven Central</a>.</li>
+                <li><a href="https://github.com/FrodyGr/authforge" target="_blank" rel="noopener">AuthForge</a> — base lista para usar de autenticación: JWT, login con Google/GitHub, doble factor y límites de peticiones. Publicada en <a href="https://central.sonatype.com/artifact/io.github.frodygr/authforge" target="_blank" rel="noopener">Maven Central</a>.</li>
+                <li><a href="https://github.com/FrodyGr/AgentGuard" target="_blank" rel="noopener">AgentGuard</a> — capa de seguridad para apps con IA en Java: oculta datos personales antes de enviarlos al modelo y frena prompt injections. <a href="playground/index.html#agentguard">Probar</a></li>
+                <li><a href="https://github.com/FrodyGr/EvidenceChain" target="_blank" rel="noopener">EvidenceChain</a> — registro de eventos que no se puede alterar sin que se note (árboles de Merkle). Nace de mi trabajo como perito. <a href="playground/index.html#evidencechain">Probar</a></li>
+                <li><a href="https://github.com/FrodyGr/LoomDoctor" target="_blank" rel="noopener">LoomDoctor</a> — detecta en tiempo real los problemas típicos de los Virtual Threads, como el pinning o los pools saturados. <a href="playground/index.html#loomdoctor">Probar</a></li>
+            </ul>
+
+            <h3 id="webs" class="subhead">Webs</h3>
+            <ul class="repo-list">
+                <li><a href="https://ceanalisisdigital.es" target="_blank" rel="noopener">CE Análisis Digital</a> — la web de mi despacho de peritaje informático.</li>
+                <li><a href="https://transportesexpositotoledo.com/" target="_blank" rel="noopener">Transportes Expósito Toledo</a> — empresa de transporte urgente de mercancías entre España y Portugal.</li>
+                <li><a href="https://www.ibestan.net" target="_blank" rel="noopener">Ibestan</a> — web corporativa de Ibérica de Estanqueidad, empresa industrial.</li>
+            </ul>
+
+            <h3 class="subhead">Demos y otros proyectos</h3>
+            <ul class="projects">
+                <li class="project">
+                    <h4>Java Labs (playground)</h4>
+                    <p>Simulador en el navegador para ver cómo se comportan mis librerías sin instalar nada.</p>
+                    <p class="links"><a href="playground/index.html">Probar</a></p>
+                </li>
+                <li class="project">
+                    <h4>JavaPedia</h4>
+                    <p>Una referencia de Java con 20 secciones, ejemplos y buscador. En español e inglés.</p>
+                    <p class="links"><a href="javapedia/index.html">Probar</a></p>
+                </li>
+                <li class="project">
+                    <h4>DevAssistant</h4>
+                    <p>Chat para programadores conectado a Llama 3 a través de Groq. Muestra el código con formato.</p>
+                    <p class="links"><a href="devassistant/index.html">Probar</a></p>
+                </li>
+                <li class="project">
+                    <h4>DevMetrics</h4>
+                    <p>Panel con la actividad de un usuario de GitHub: mapa de contribuciones y gráficas.</p>
+                    <p class="links"><a href="devmetrics/index.html">Probar</a></p>
+                </li>
+                <li class="project">
+                    <h4>Entrenador de microexpresiones</h4>
+                    <p>Muestra una cara durante unos milisegundos y tienes que adivinar qué emoción expresaba.</p>
+                    <p class="links"><a href="microexpresiones/index.html">Probar</a></p>
+                </li>
+                <li class="project">
+                    <h4>El tiempo en España</h4>
+                    <p>Mapa con el tiempo de las principales ciudades, hecho con Leaflet y Open-Meteo.</p>
+                    <p class="links"><a href="weather-app/index.html">Probar</a></p>
+                </li>
+                <li class="project">
+                    <h4>Java Agents Labs</h4>
+                    <p>Experimentos creando agentes de IA en Java 21 con LangChain4j y OpenAI.</p>
+                    <p class="links"><a href="https://github.com/FrodyGr/java-agents-labs" target="_blank" rel="noopener">Código</a></p>
+                </li>
+                <li class="project">
+                    <h4>Serverless AWS Pizza</h4>
+                    <p>Pedidos procesados de forma asíncrona con AWS Lambda y SQS.</p>
+                    <p class="links"><a href="https://github.com/FrodyGr/Serverless-lambda-pizza" target="_blank" rel="noopener">Código</a></p>
+                </li>
+                <li class="project">
+                    <h4>Cursed Cemetery</h4>
+                    <p>Un juego de terror en 3D que hice con Unreal Engine 5 para aprender desarrollo de videojuegos.</p>
+                    <p class="links"><a href="https://frodygr.itch.io/cursed-cementery" target="_blank" rel="noopener">Jugar en itch.io</a></p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Herramientas y formación -->
+        <section class="block two-col">
+            <div>
+                <h2>Con qué trabajo</h2>
+                <p class="label">A diario</p>
+                <p>Java, Spring Boot, Spring Security, PostgreSQL, Oracle, Docker, Git, Jenkins, SonarQube</p>
+                <p class="label">También he usado</p>
+                <p>Python, JavaScript, TypeScript, React, Node.js, AWS, GCP, Kubernetes, Kafka, Elasticsearch, MongoDB, MySQL, PHP, C, Bash</p>
+            </div>
+            <div>
+                <h2>Formación</h2>
+                <p><strong>Máster en Ingeniería Informática</strong><br>Universitat Oberta de Catalunya (UOC) · En curso</p>
+                <p><strong>Grado en Ingeniería Informática</strong><br>Universitat Oberta de Catalunya (UOC) · 2019 — 2024</p>
+                <p><strong>CFGS Administración de Sistemas Informáticos en Red</strong><br>IES Albarregas · 2012 — 2014</p>
             </div>
         </section>
 
-        <!-- ========== PROYECTOS SHOWCASE CON PESTAÑAS (TABS) ========== -->
-        <section class="section" id="projects">
-            <div class="container">
-                <div class="section-header">
-                    <div class="section-pill">
-                        <i class="fas fa-star"></i> Portafolio
-                    </div>
-                    <h2 class="section-title">Proyectos, Libros & Software</h2>
-                    <p class="section-description">
-                        Explora mis libros técnicos publicados en Amazon, plataformas web para empresas y clientes, librerías Java open source de alta concurrencia y proyectos de inteligencia artificial.
-                    </p>
-                    <div style="margin-top: 1.25rem; display: flex; justify-content: center;">
-                        <a href="playground/index.html" class="btn-primary" style="font-size: 0.88rem; padding: 0.55rem 1.35rem; background: linear-gradient(135deg, #2563eb, #7c3aed); box-shadow: 0 0 20px rgba(124, 58, 237, 0.35);">
-                            <i class="fas fa-flask"></i> Probar Simulador Interactivo de Librerías (Java Labs)
-                        </a>
-                    </div>
-                </div>
-
-                <!-- ==================== 1. LIBROS PUBLICADOS (AMAZON) ==================== -->
-                <div class="project-category-block" id="books">
-                    <div class="category-header">
-                        <div class="category-header-title">
-                            <div class="category-icon books"><i class="fas fa-book"></i></div>
-                            <div>
-                                <h3>Libros Publicados en Amazon</h3>
-                            </div>
-                        </div>
-                        <span class="category-count">3 Libros</span>
-                    </div>
-
-                    <div class="projects-grid">
-
-                    <!-- Java POP: Programación Orientada a Principiantes -->
-                    <div class="project-card" data-category="books">
-                        <div class="project-thumbnail book-thumbnail">
-                            <img src="assets/images/libro-java-pop.jpg" alt="Libro Java POP: Programación Orientada a Principiantes">
-                            <span class="badge-tag badge-book"><i class="fab fa-amazon"></i> Best Seller</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Libro Técnico / Amazon</span>
-                            </div>
-                            <h4>Java POP: Programación Orientada a Principiantes</h4>
-                            <p>Guía exhaustiva y accesible para dominar la programación orientada a objetos desde cero. Fundamentos de sintaxis moderna, diseño de clases, encapsulamiento, colecciones y buenas prácticas en Java.</p>
-                            <div class="tech-pills">
-                                <span>Java Moderno</span><span>POO</span><span>Fundamentos</span><span>Buenas Prácticas</span><span>Amazon</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://www.amazon.es/Java-POP-Programaci%C3%B3n-Orientada-Principiantes/dp/B0H7RM4TQB" target="_blank" rel="noopener" class="link-btn amazon">
-                                    <i class="fab fa-amazon"></i> Ver en Amazon
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Java POA: Programación Orientada a Avanzados -->
-                    <div class="project-card" data-category="books">
-                        <div class="project-thumbnail book-thumbnail">
-                            <img src="assets/images/libro-java-poa.jpg" alt="Libro Java POA: Programación Orientada a Avanzados">
-                            <span class="badge-tag badge-book"><i class="fab fa-amazon"></i> Nivel Avanzado</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Libro Técnico / Amazon</span>
-                            </div>
-                            <h4>Java P.O.A.: Programación Orientada a Avanzados</h4>
-                            <p>Inmersión en concurrencia moderna, arquitectura interna de la JVM, Project Loom (Virtual Threads), optimización de memoria/GC y patrones arquitectónicos para microservicios de alto rendimiento.</p>
-                            <div class="tech-pills">
-                                <span>Concurrencia</span><span>JVM Internals</span><span>Virtual Threads</span><span>Microservicios</span><span>Amazon</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://www.amazon.es/gp/product/B0H8D56PM1" target="_blank" rel="noopener" class="link-btn amazon">
-                                    <i class="fab fa-amazon"></i> Ver en Amazon
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Java POE: Programación Orientada a Expertos -->
-                    <div class="project-card" data-category="books">
-                        <div class="project-thumbnail book-thumbnail">
-                            <img src="assets/images/libro-java-poe.jpg" alt="Libro Java POE: Programación Orientada a Expertos">
-                            <span class="badge-tag badge-book"><i class="fab fa-amazon"></i> Nivel Experto</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Libro Técnico / Amazon</span>
-                            </div>
-                            <h4>Java POE: Programación Orientada a Expertos</h4>
-                            <p>Diseño de sistemas distribuidos a hiperescala, arquitecturas low-latency, criptografía aplicada, resiliencia empresarial, cloud native y seguridad crítica en producción.</p>
-                            <div class="tech-pills">
-                                <span>Sistemas Distribuidos</span><span>Low Latency</span><span>Criptografía</span><span>Cloud Native</span><span>Amazon</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://www.amazon.es/gp/product/B0H8JSP11F" target="_blank" rel="noopener" class="link-btn amazon">
-                                    <i class="fab fa-amazon"></i> Ver en Amazon
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ==================== 2. WEBS DE CLIENTES ==================== -->
-            <div class="project-category-block" id="clients">
-                <div class="category-header">
-                    <div class="category-header-title">
-                        <div class="category-icon clients"><i class="fas fa-globe"></i></div>
-                        <div>
-                            <h3>Webs Corporativas & Clientes</h3>
-                        </div>
-                    </div>
-                    <span class="category-count">3 Proyectos</span>
-                </div>
-
-                <div class="projects-grid">
-
-                    <!-- CE Análisis Digital -->
-                    <div class="project-card" data-category="clients">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/ceanalisisdigital.png" alt="CE Análisis Digital - Peritaje Informático Forense">
-                            <span class="badge-tag badge-client">En Producción</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Despacho Profesional / Web</span>
-                            </div>
-                            <h4>CE Análisis Digital</h4>
-                            <p>Plataforma web y despacho profesional de peritaje informático forense (Colegiado nº 03624, Barcelona). Metodología bajo norma ISO 27037 de cadena de custodia, peritaje de WhatsApp, ciberdelitos y ratificación judicial.</p>
-                            <div class="tech-pills">
-                                <span>Peritaje Forense</span><span>ISO 27037</span><span>SEO</span><span>Ciberdelitos</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://ceanalisisdigital.es/" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fas fa-external-link-alt"></i> Visitar Web
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Transportes Expósito Toledo -->
-                    <div class="project-card" data-category="clients">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/transportes-exposito.jpg" alt="Transportes Expósito Toledo - Transporte Urgente">
-                            <span class="badge-tag badge-client">En Producción</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Logística / Web Corporativa</span>
-                            </div>
-                            <h4>Transportes Expósito Toledo</h4>
-                            <p>Sitio web corporativo de transporte urgente de mercancías 24h directo en furgoneta sin transbordos (Toledo, España y Portugal). Diseño responsive moderno, optimización de conversión rápida y posicionamiento SEO local.</p>
-                            <div class="tech-pills">
-                                <span>Diseño Web</span><span>Logística</span><span>Responsive</span><span>SEO Local</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://transportesexpositotoledo.com/" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fas fa-external-link-alt"></i> Visitar Web
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Ibestan -->
-                    <div class="project-card" data-category="clients">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/ibestan.png" alt="Ibestan Ibérica de Estanqueidad">
-                            <span class="badge-tag badge-client">En Producción</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Industrial / B2B</span>
-                            </div>
-                            <h4>Ibestan — Web profesional</h4>
-                            <p>Web corporativa desarrollada para Ibérica de Estanqueidad, empresa industrial líder en soluciones de estanqueidad técnica. Catálogo digital estructurado, diseño responsive y SEO optimizado.</p>
-                            <div class="tech-pills">
-                                <span>Web Corporativa</span><span>B2B Industrial</span><span>Diseño</span><span>SEO</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://www.ibestan.net" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fas fa-external-link-alt"></i> Visitar Web
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ==================== 3. OPEN SOURCE & JAVA ==================== -->
-            <div class="project-category-block" id="opensource">
-                <div class="category-header">
-                    <div class="category-header-title">
-                        <div class="category-icon opensource"><i class="fas fa-code-branch"></i></div>
-                        <div>
-                            <h3>Librerías Open Source & Java</h3>
-                        </div>
-                    </div>
-                    <span class="category-count">7 Librerías</span>
-                </div>
-
-                <div class="projects-grid">
-
-                    <!-- ScopeFlow -->
-                    <div class="project-card" data-category="opensource">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/scopeflow.jpg" alt="ScopeFlow — Thread Context Propagation Java">
-                            <span class="badge-tag badge-opensource">Open Source</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Java 21+ / Concurrencia</span>
-                            </div>
-                            <h4>ScopeFlow</h4>
-                            <p>Librería Java para propagación automática de contexto entre hilos. Resuelve la pérdida del MDC en virtual threads con Spring Boot starter, bridge a OpenTelemetry y Micrometer, CI/CD y 96 tests.</p>
-                            <div class="tech-pills">
-                                <span>Java 21</span><span>Spring Boot</span><span>Virtual Threads</span><span>OpenTelemetry</span><span>Maven Central</span><span>Apache 2.0</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://github.com/FrodyGr/scopeflow" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fab fa-github"></i> Repositorio
-                                </a>
-                                <a href="https://github.com/FrodyGr/scopeflow/wiki" target="_blank" rel="noopener" class="link-btn">
-                                    <i class="fas fa-book-open"></i> Wiki
-                                </a>
-                                <a href="https://central.sonatype.com/artifact/io.github.frodygr/scopeflow-core" target="_blank" rel="noopener" class="link-btn">
-                                    <i class="fas fa-box-open"></i> Maven Central
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Fuse -->
-                    <div class="project-card" data-category="opensource">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/fuse-logo.jpg" alt="Fuse — Circuit Breaker Java" class="contain-fit">
-                            <span class="badge-tag badge-opensource">Open Source</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Microservicios / Resiliencia</span>
-                            </div>
-                            <h4>Fuse</h4>
-                            <p>Librería Java ultra ligera de Circuit Breaker para microservicios. Cero dependencias en runtime (100% JDK concurrente lock-free con AtomicReference CAS), JAR menor a 20 KB, soporte Maven/Gradle y umbrales configurables.</p>
-                            <div class="tech-pills">
-                                <span>Java 17+</span><span>Circuit Breaker</span><span>Lock-Free CAS</span><span>Zero Deps</span><span>Maven Central</span><span>Apache 2.0</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://github.com/FrodyGr/Fuse" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fab fa-github"></i> Repositorio
-                                </a>
-                                <a href="https://github.com/FrodyGr/Fuse/wiki" target="_blank" rel="noopener" class="link-btn">
-                                    <i class="fas fa-book-open"></i> Wiki
-                                </a>
-                                <a href="playground/index.html#fuse" class="link-btn">
-                                    <i class="fas fa-play"></i> Probar Demo
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- OpenAPIGuard -->
-                    <div class="project-card" data-category="opensource">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/openapiguard.jpg" alt="OpenAPIGuard — OpenAPI Security Scanning">
-                            <span class="badge-tag badge-opensource">Open Source</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Seguridad / CI/CD</span>
-                            </div>
-                            <h4>OpenAPIGuard</h4>
-                            <p>Librería de validación de seguridad para especificaciones OpenAPI/Swagger. Detecta vulnerabilidades OWASP Top 10 y genera reportes SARIF automáticos listos para integrar en pipelines CI/CD.</p>
-                            <div class="tech-pills">
-                                <span>Java 21</span><span>OWASP Top 10</span><span>JUnit 5</span><span>SARIF CI/CD</span><span>Maven Central</span><span>Apache 2.0</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://github.com/FrodyGr/OpenAPIGuard" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fab fa-github"></i> Repositorio
-                                </a>
-                                <a href="https://github.com/FrodyGr/OpenAPIGuard/wiki" target="_blank" rel="noopener" class="link-btn">
-                                    <i class="fas fa-book-open"></i> Wiki
-                                </a>
-                                <a href="https://central.sonatype.com/artifact/io.github.frodygr/openapiguard-junit5" target="_blank" rel="noopener" class="link-btn">
-                                    <i class="fas fa-box-open"></i> Maven Central
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- AuthForge -->
-                    <div class="project-card" data-category="opensource">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/authforge.jpg" alt="AuthForge — Authentication Platform">
-                            <span class="badge-tag badge-opensource">Starter Kit</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Autenticación / Seguridad</span>
-                            </div>
-                            <h4>AuthForge</h4>
-                            <p>Starter kit completo de autenticación y autorización para microservicios: JWT, OAuth2 (Google/GitHub), 2FA TOTP, Rate Limiting, Feature Flags y SonarQube con 100% de cobertura.</p>
-                            <div class="tech-pills">
-                                <span>Spring Boot 3.2</span><span>Spring Security 6</span><span>JWT + 2FA</span><span>OAuth2</span><span>Docker</span><span>Maven Central</span><span>MIT</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://github.com/FrodyGr/authforge" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fab fa-github"></i> Repositorio
-                                </a>
-                                <a href="https://github.com/FrodyGr/authforge/wiki" target="_blank" rel="noopener" class="link-btn">
-                                    <i class="fas fa-book-open"></i> Wiki
-                                </a>
-                                <a href="https://central.sonatype.com/artifact/io.github.frodygr/authforge" target="_blank" rel="noopener" class="link-btn">
-                                    <i class="fas fa-box-open"></i> Maven Central
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- AgentGuard -->
-                    <div class="project-card" data-category="opensource">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/agentguard.jpg" alt="AgentGuard — Enterprise AI Security & PII Masking" class="contain-fit">
-                            <span class="badge-tag badge-opensource">Open Source</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">IA / Seguridad / Spring AI</span>
-                            </div>
-                            <h4>AgentGuard</h4>
-                            <p>Firewall y suite de seguridad para aplicaciones de Inteligencia Artificial en Java (Spring AI, LangChain4j). Enmascaramiento reversible de PII con validación Luhn, firewall contra prompt injections, control de cuotas de tokens y aspecto declarativo <code>@SecurePrompt</code>.</p>
-                            <div class="tech-pills">
-                                <span>Java 21</span><span>Spring Boot 3</span><span>LangChain4j / Spring AI</span><span>PII Masking</span><span>Luhn Check</span><span>Apache 2.0</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://github.com/FrodyGr/AgentGuard" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fab fa-github"></i> Repositorio
-                                </a>
-                                <a href="https://github.com/FrodyGr/AgentGuard/wiki" target="_blank" rel="noopener" class="link-btn">
-                                    <i class="fas fa-book-open"></i> Wiki
-                                </a>
-                                <a href="playground/index.html#agentguard" class="link-btn">
-                                    <i class="fas fa-play"></i> Probar Demo
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- EvidenceChain -->
-                    <div class="project-card" data-category="opensource">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/evidencechain.jpg" alt="EvidenceChain — Cryptographic Audit Trail & Forensic Ledger" class="contain-fit">
-                            <span class="badge-tag badge-opensource">Open Source</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Forense Digital / Criptografía</span>
-                            </div>
-                            <h4>EvidenceChain</h4>
-                            <p>Libro mayor criptográfico inmutable con árboles de Merkle y SHA-256 para trazabilidad probatoria de eventos. Diseñado bajo metodología pericial judicial (Colegiado nº 03624), verificación de inclusión O(log N), exportación de dictámenes y aspecto <code>@AuditedEvidence</code>.</p>
-                            <div class="tech-pills">
-                                <span>Java 21</span><span>Merkle Trees</span><span>SHA-256</span><span>Peritaje Forense</span><span>Spring Boot</span><span>Apache 2.0</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://github.com/FrodyGr/EvidenceChain" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fab fa-github"></i> Repositorio
-                                </a>
-                                <a href="https://github.com/FrodyGr/EvidenceChain/wiki" target="_blank" rel="noopener" class="link-btn">
-                                    <i class="fas fa-book-open"></i> Wiki
-                                </a>
-                                <a href="playground/index.html#evidencechain" class="link-btn">
-                                    <i class="fas fa-play"></i> Probar Demo
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- LoomDoctor -->
-                    <div class="project-card" data-category="opensource">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/loomdoctor.jpg" alt="LoomDoctor — Virtual Thread Diagnostics & Telemetry" class="contain-fit">
-                            <span class="badge-tag badge-opensource">Open Source</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Java 21+ / Virtual Threads</span>
-                            </div>
-                            <h4>LoomDoctor</h4>
-                            <p>Herramienta de telemetría y diagnóstico en tiempo real para Virtual Threads en Java 21+ (Project Loom). Detección de carrier thread pinning en bloques sincronizados, monitor de saturación de connection pools y endpoint nativo Spring Boot Actuator.</p>
-                            <div class="tech-pills">
-                                <span>Java 21</span><span>Project Loom</span><span>Virtual Threads</span><span>Spring Boot Actuator</span><span>Starvation Monitor</span><span>Apache 2.0</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://github.com/FrodyGr/LoomDoctor" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fab fa-github"></i> Repositorio
-                                </a>
-                                <a href="https://github.com/FrodyGr/LoomDoctor/wiki" target="_blank" rel="noopener" class="link-btn">
-                                    <i class="fas fa-book-open"></i> Wiki
-                                </a>
-                                <a href="playground/index.html#loomdoctor" class="link-btn">
-                                    <i class="fas fa-play"></i> Probar Demo
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ==================== 4. IA & APLICACIONES ==================== -->
-            <div class="project-category-block" id="apps">
-                <div class="category-header">
-                    <div class="category-header-title">
-                        <div class="category-icon apps"><i class="fas fa-brain"></i></div>
-                        <div>
-                            <h3>IA, Simuladores & Aplicaciones</h3>
-                        </div>
-                    </div>
-                    <span class="category-count">8 Demos & Apps</span>
-                </div>
-
-                <div class="projects-grid">
-
-                    <!-- Java Agents Labs -->
-                    <div class="project-card" data-category="apps">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/java-agents.jpg" alt="Java Agents Labs — Autonomous AI in Java">
-                            <span class="badge-tag badge-interactive">IA & LLM</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Inteligencia Artificial</span>
-                            </div>
-                            <h4>Java Agents Labs</h4>
-                            <p>Laboratorio experimental para creación y orquestación de agentes autónomos de Inteligencia Artificial en Java 21 utilizando LangChain4j y modelos LLM de OpenAI.</p>
-                            <div class="tech-pills">
-                                <span>Java 21</span><span>LangChain4j</span><span>AI Agents</span><span>OpenAI</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://github.com/FrodyGr/java-agents-labs" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fab fa-github"></i> Ver Repositorio
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- DevAssistant AI -->
-                    <div class="project-card" data-category="apps">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/devassistant.jpg" alt="DevAssistant AI — AI Coding Assistant">
-                            <span class="badge-tag badge-interactive">Demo en Vivo</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Chatbot / LLM</span>
-                            </div>
-                            <h4>DevAssistant AI</h4>
-                            <p>Asistente virtual para desarrolladores conectado a la API de Groq / Llama 3 con inferencia ultrarrápida, parseo de markdown y resaltado de código en tiempo real.</p>
-                            <div class="tech-pills">
-                                <span>Groq API</span><span>Llama 3</span><span>Markdown</span><span>Async JS</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="devassistant/index.html" target="_blank" class="link-btn primary">
-                                    <i class="fas fa-play"></i> Probar Demo
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- DevMetrics Dashboard -->
-                    <div class="project-card" data-category="apps">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/devmetrics.jpg" alt="DevMetrics Dashboard — GitHub Analytics">
-                            <span class="badge-tag badge-interactive">Demo en Vivo</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Herramienta Visual</span>
-                            </div>
-                            <h4>DevMetrics Dashboard</h4>
-                            <p>Dashboard interactivo visual para GitHub con mapa de calor SVG y gráficos dinámicos de contribuciones en vivo sin requerir dependencias pesadas.</p>
-                            <div class="tech-pills">
-                                <span>JavaScript</span><span>GitHub API</span><span>CSS Grid</span><span>Chart.js</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="devmetrics/index.html" target="_blank" class="link-btn primary">
-                                    <i class="fas fa-play"></i> Probar Demo
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Serverless AWS Pizza -->
-                    <div class="project-card" data-category="apps">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/serverless-pizza.jpg" alt="Serverless AWS Pizza — Cloud Architecture">
-                            <span class="badge-tag badge-interactive">Cloud Architecture</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Serverless / Cloud</span>
-                            </div>
-                            <h4>Serverless AWS Pizza</h4>
-                            <p>Arquitectura serverless en AWS con funciones Lambda, colas de mensajería Amazon SQS y Serverless Framework en Node.js para procesamiento de pedidos asíncrono.</p>
-                            <div class="tech-pills">
-                                <span>AWS Lambda</span><span>Amazon SQS</span><span>Serverless</span><span>Node.js</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://github.com/FrodyGr/Serverless-lambda-pizza" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fab fa-github"></i> Ver Repositorio
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Microexpressions Detector -->
-                    <div class="project-card" data-category="apps">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/microexpressions.jpg" alt="Microexpressions Detector — Computer Vision">
-                            <span class="badge-tag badge-interactive">Demo en Vivo</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Machine Learning</span>
-                            </div>
-                            <h4>Microexpressions Detector</h4>
-                            <p>Reconocimiento de microexpresiones faciales y emociones en tiempo real mediante TensorFlow.js directamente en el navegador del usuario sin servidores externos.</p>
-                            <div class="tech-pills">
-                                <span>TensorFlow.js</span><span>WebCam API</span><span>Visión Artificial</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="microexpresiones/index.html" target="_blank" class="link-btn primary">
-                                    <i class="fas fa-play"></i> Probar Demo
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Weather App España -->
-                    <div class="project-card" data-category="apps">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/weather-app.jpg" alt="Weather App España — Map Meteorológico">
-                            <span class="badge-tag badge-interactive">Demo en Vivo</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Geo & Meteorología</span>
-                            </div>
-                            <h4>Weather App España</h4>
-                            <p>Mapa del tiempo interactivo para ciudades españolas con Leaflet.js y Open-Meteo API. Búsqueda instantánea, marcadores dinámicos y previsión detallada.</p>
-                            <div class="tech-pills">
-                                <span>Leaflet.js</span><span>Open-Meteo</span><span>CSS3</span><span>Async API</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="weather-app/index.html" target="_blank" class="link-btn primary">
-                                    <i class="fas fa-play"></i> Probar Demo
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- JavaPedia -->
-                    <div class="project-card" data-category="apps">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/javapedia.jpg" alt="JavaPedia — Enciclopedia Java">
-                            <span class="badge-tag badge-interactive">Demo en Vivo</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Educación / SPA</span>
-                            </div>
-                            <h4>JavaPedia — Enciclopedia Java</h4>
-                            <p>Referencia técnica exhaustiva de Java con 20 secciones, ejemplos prácticos, buscador integrado y soporte bilingüe (Español / Inglés).</p>
-                            <div class="tech-pills">
-                                <span>Java</span><span>Prism.js</span><span>SPA</span><span>i18n</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="javapedia/index.html" target="_blank" class="link-btn primary">
-                                    <i class="fas fa-play"></i> Probar Demo
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Cursed Cemetery -->
-                    <div class="project-card" data-category="apps">
-                        <div class="project-thumbnail">
-                            <img src="assets/images/cursed-cementery.png" alt="Cursed Cemetery 3D Horror Game">
-                            <span class="badge-tag badge-interactive">Videojuego 3D</span>
-                        </div>
-                        <div class="project-details">
-                            <div class="project-header-meta">
-                                <span class="project-category-label">Unreal Engine 5</span>
-                            </div>
-                            <h4>Cursed Cemetery</h4>
-                            <p>Videojuego de terror 3D desarrollado en Unreal Engine 5 y publicado en itch.io. Incluye sistema de físicas, nivel completo, iluminación inmersiva y objetivos.</p>
-                            <div class="tech-pills">
-                                <span>Unreal Engine 5</span><span>Blueprints</span><span>3D Audio</span>
-                            </div>
-                            <div class="project-links-bar">
-                                <a href="https://frodygr.itch.io/cursed-cementery" target="_blank" rel="noopener" class="link-btn primary">
-                                    <i class="fab fa-itch-io"></i> Jugar en itch.io
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </section>
-
-        <!-- ========== TRAYECTORIA PROFESIONAL ========== -->
-        <section class="section" id="experience">
-            <div class="container">
-                <div class="section-header">
-                    <div class="section-pill">
-                        <i class="fas fa-history"></i> Experiencia
-                    </div>
-                    <h2 class="section-title">Trayectoria Profesional</h2>
-                    <p class="section-description">
-                        Más de 8 años construyendo software en sectores críticos: ciberseguridad, energía, logística automatizada y consultoría tecnológica.
-                    </p>
-                </div>
-
-                <div class="timeline">
-                    <!-- UST -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-header">
-                                <div class="timeline-role">Senior Software Developer · <span class="timeline-company">UST España & Latam</span></div>
-                                <div class="timeline-date">Abr 2025 — Presente</div>
-                            </div>
-                            <p>Desarrollo de aplicaciones empresariales escalables con Java y Spring Boot. Implementación y mantenimiento de microservicios en ecosistema AWS, optimizando despliegues y colaborando en squads ágiles internacionales.</p>
-                            <div class="tech-pills">
-                                <span>Java</span><span>Spring Boot</span><span>Microservicios</span><span>AWS</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- S2 Grupo -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-header">
-                                <div class="timeline-role">Tech Lead · <span class="timeline-company">S2 Grupo</span></div>
-                                <div class="timeline-date">May 2023 — Ene 2025</div>
-                            </div>
-                            <p>Liderazgo técnico de un equipo de 6 desarrolladores para proyectos del sector de la ciberseguridad. Toma de decisiones en arquitectura hexagonal, gestión de BBDD relacionales y NoSQL (Elasticsearch), e impartición de formación técnica a clientes y niveles L2/L3.</p>
-                            <div class="tech-pills">
-                                <span>Arquitectura Hexagonal</span><span>Elasticsearch</span><span>Spring Security</span><span>CI/CD Jenkins</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Selectra -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-header">
-                                <div class="timeline-role">Tech Lead · <span class="timeline-company">Selectra</span></div>
-                                <div class="timeline-date">Ene 2023 — May 2023</div>
-                            </div>
-                            <p>Liderazgo técnico en proyectos del sector energético. Desarrollo de soluciones escalables, gestión de equipos y coordinación con stakeholders técnicos y de negocio.</p>
-                            <div class="tech-pills">
-                                <span>Java</span><span>Oracle Database</span><span>PostgreSQL</span><span>Git</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Dematic -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-header">
-                                <div class="timeline-role">Analista Sénior · <span class="timeline-company">Dematic</span></div>
-                                <div class="timeline-date">Feb 2020 — Ene 2023</div>
-                            </div>
-                            <p>Análisis y desarrollo de sistemas de automatización logística. Implementación de soluciones para almacenes automatizados con equipos internacionales usando Spring Boot y Oracle.</p>
-                            <div class="tech-pills">
-                                <span>Oracle Database</span><span>Spring Boot</span><span>JPA</span><span>Spring Security</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- KNAPP -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-header">
-                                <div class="timeline-role">Software System Engineer · <span class="timeline-company">KNAPP Logistics Automation</span></div>
-                                <div class="timeline-date">Sep 2017 — Feb 2020</div>
-                            </div>
-                            <p>Instalación y configuración de software logístico en instalaciones de clientes en más de 30 países. Programación de personalizaciones, cooperación con departamentos en Austria y formación de clientes.</p>
-                            <div class="tech-pills">
-                                <span>Oracle Database</span><span>Java</span><span>Spring Boot</span><span>Unix Server</span><span>Bash</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Prakmatic -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-header">
-                                <div class="timeline-role">Programador · <span class="timeline-company">Prakmatic</span></div>
-                                <div class="timeline-date">Jul 2016 — Jul 2017</div>
-                            </div>
-                            <p>DevOps en Telefónica. Desarrollo web con HTML, CSS, PHP, JavaScript y AJAX. Participación activa en reuniones Scrum y desarrollo ágil de aplicaciones.</p>
-                            <div class="tech-pills">
-                                <span>HTML/CSS</span><span>PHP</span><span>JavaScript</span><span>MySQL</span><span>DevOps</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- ANSON grupo MICROMA -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-header">
-                                <div class="timeline-role">IT Technician · <span class="timeline-company">ANSON grupo MICROMA</span></div>
-                                <div class="timeline-date">Mar 2014 — Oct 2015</div>
-                            </div>
-                            <p>Atención al público, soporte técnico, mantenimiento de software para clientes, técnico de hardware y formación de usuarios en nuevos sistemas.</p>
-                            <div class="tech-pills">
-                                <span>Soporte Técnico</span><span>Hardware</span><span>Software</span><span>Formación</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <!-- Contacto -->
+        <section id="contacto" class="block contact">
+            <h2>Contacto</h2>
+            <p>
+                Si buscas a alguien para tu equipo, necesitas una web o un informe pericial, escríbeme a
+                <a href="mailto:carlos.cjec@gmail.com">carlos.cjec@gmail.com</a>.
+                También me encuentras en <a href="https://www.linkedin.com/in/carlos-exposito-ceballo" target="_blank" rel="noopener">LinkedIn</a>.
+            </p>
         </section>
-
-        <!-- ========== SOBRE MÍ & STACK TÉCNICO ========== -->
-        <section class="section" id="about">
-            <div class="container">
-                <div class="section-header">
-                    <div class="section-pill">
-                        <i class="fas fa-user"></i> Perfil
-                    </div>
-                    <h2 class="section-title">Sobre Mí & Habilidades</h2>
-                </div>
-
-                <div class="about-grid">
-                    <!-- Columna Izquierda: Historia y Formación -->
-                    <div class="about-text-card">
-                        <p>
-                            Empecé a programar a los 14 años creando páginas web en PHP y desde entonces la tecnología se convirtió en mi vocación. Cursé la carrera de <strong>Ingeniería Informática</strong> en la Universitat Oberta de Catalunya (UOC) mientras trabajaba en el sector.
-                        </p>
-                        <p>
-                            A lo largo de más de <strong>8 años de carrera</strong> he transitado por sectores de alta exigencia técnica como la automatización logística internacional (+30 países), la ciberseguridad defensiva, el sector energético y la consultoría enterprise.
-                        </p>
-                        <p>
-                            Además de mi faceta como desarrollador de software y librerías open source, soy <strong>Perito Informático Forense Colegiado (nº 03624)</strong>, aplicando metodologías forenses y normativa ISO 27037 para la validez probatoria de evidencias digitales.
-                        </p>
-                        <p>
-                            También soy autor de la <strong>Trilogía de Libros Java en Amazon</strong> (<em>Java POP</em>, <em>Java POA</em> y <em>Java POE</em>), donde sintetizo años de experiencia en desarrollo software: desde la programación orientada a objetos moderna hasta la arquitectura interna de la JVM, concurrencia avanzada con Project Loom y sistemas distribuidos en la nube.
-                        </p>
-
-                        <div class="education-list">
-                            <div class="edu-card">
-                                <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
-                                <div class="edu-details">
-                                    <h5>Grado en Ingeniería Informática</h5>
-                                    <span>Universitat Oberta de Catalunya (UOC) · 2019 — 2024</span>
-                                </div>
-                            </div>
-                            <div class="edu-card">
-                                <div class="edu-icon"><i class="fas fa-network-wired"></i></div>
-                                <div class="edu-details">
-                                    <h5>CFGS Administración de Sistemas Informáticos en Red</h5>
-                                    <span>IES Albarregas · 2012 — 2014</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Columna Derecha: Stack Tecnológico Agrupado -->
-                    <div class="stack-groups-card">
-                        <div class="stack-group">
-                            <h4><i class="fas fa-code"></i> Lenguajes de Programación</h4>
-                            <div class="stack-chips">
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"> Java (21+)</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"> Python</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"> JavaScript</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript"> TypeScript</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C"> C</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP"> PHP</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash"> Bash</div>
-                            </div>
-                        </div>
-
-                        <div class="stack-group">
-                            <h4><i class="fas fa-cubes"></i> Frameworks & Arquitectura</h4>
-                            <div class="stack-chips">
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring"> Spring Boot</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Security"> Spring Security</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"> React</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"> Node.js</div>
-                                <div class="chip"><i class="fas fa-network-wired" style="color: #38bdf8"></i> Microservicios</div>
-                            </div>
-                        </div>
-
-                        <div class="stack-group">
-                            <h4><i class="fas fa-cloud"></i> Cloud & DevOps</h4>
-                            <div class="stack-chips">
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS"> AWS</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP"> GCP</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"> Docker</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes"> Kubernetes</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" alt="Jenkins"> Jenkins</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" alt="SonarQube"> SonarQube</div>
-                            </div>
-                        </div>
-
-                        <div class="stack-group">
-                            <h4><i class="fas fa-database"></i> Bases de Datos & Mensajería</h4>
-                            <div class="stack-chips">
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"> PostgreSQL</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"> MySQL</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB"> MongoDB</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle"> Oracle DB</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elasticsearch/elasticsearch-original.svg" alt="Elasticsearch"> Elasticsearch</div>
-                                <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" alt="Kafka"> Apache Kafka</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ========== CONTACTO ========== -->
-        <section class="section" id="contact">
-            <div class="container">
-                <div class="contact-card">
-                    <div class="section-pill">
-                        <i class="fas fa-envelope-open-text"></i> Contacto Directo
-                    </div>
-                    <h3>¿Iniciamos una colaboración?</h3>
-                    <p>
-                        Tanto si buscas un ingeniero backend senior para tu equipo, como si necesitas desarrollar una web corporativa para tu negocio o requieres un informe pericial informático judicial, estaré encantado de escucharte.
-                    </p>
-
-                    <div class="contact-buttons-wrapper">
-                        <!-- Copiado de email con feedback -->
-                        <div class="email-copy-box" id="emailCopyBtn" title="Clic para copiar al portapapeles">
-                            <i class="fas fa-copy"></i>
-                            <span>carlos.cjec@gmail.com</span>
-                        </div>
-                        <a href="mailto:carlos.cjec@gmail.com" class="btn-primary">
-                            <i class="fas fa-paper-plane"></i> Enviar Email
-                        </a>
-                        <a href="https://www.linkedin.com/in/carlos-exposito-ceballo" target="_blank" rel="noopener" class="btn-secondary">
-                            <i class="fab fa-linkedin"></i> LinkedIn
-                        </a>
-                        <a href="https://github.com/FrodyGr" target="_blank" rel="noopener" class="btn-secondary">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                    </div>
-
-                    <div class="contact-location">
-                        <i class="fas fa-clock"></i> Respuesta en menos de 24 horas · Barcelona, España · Colaboración global
-                    </div>
-                </div>
-            </div>
-        </section>
-
     </main>
 
-    <!-- Notificación Toast -->
-    <div class="toast" id="toastMessage">
-        <i class="fas fa-check-circle"></i> Email copiado al portapapeles
-    </div>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="container footer-content">
-            <div class="footer-text">
-                &copy; 2026 Carlos Expósito — Senior Full Stack Developer & Perito Informático.
-            </div>
-            <div class="footer-links">
-                <a href="https://github.com/FrodyGr" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://www.linkedin.com/in/carlos-exposito-ceballo" target="_blank" rel="noopener">LinkedIn</a>
-                <a href="https://ceanalisisdigital.es" target="_blank" rel="noopener">CE Análisis Digital</a>
-                <a href="#hero">Volver arriba ↑</a>
-            </div>
-        </div>
+    <footer class="wrap site-footer">
+        <p>© 2026 Carlos Expósito Ceballo · Barcelona</p>
+        <p>
+            <a href="https://github.com/FrodyGr" target="_blank" rel="noopener">GitHub</a> ·
+            <a href="https://ceanalisisdigital.es" target="_blank" rel="noopener">CE Análisis Digital</a>
+        </p>
     </footer>
-
-    <!-- Scripts Interactivos -->
-    <script>
-    (function () {
-        'use strict';
-
-        // 1. Cursor Glow sutil en Desktop
-        const glow = document.getElementById('cursorGlow');
-        if (window.innerWidth > 768 && glow) {
-            document.addEventListener('mousemove', function (e) {
-                glow.style.background = 'radial-gradient(500px at ' + e.clientX + 'px ' + e.clientY + 'px, rgba(56, 189, 248, 0.05), transparent 80%)';
-            });
-        }
-
-
-
-        // 3. Copiado de Email al Portapapeles con Toast Feedback
-        const copyBtn = document.getElementById('emailCopyBtn');
-        const toast = document.getElementById('toastMessage');
-
-        if (copyBtn && toast) {
-            copyBtn.addEventListener('click', function () {
-                const emailText = 'carlos.cjec@gmail.com';
-                navigator.clipboard.writeText(emailText).then(function () {
-                    toast.classList.add('show');
-                    setTimeout(function () {
-                        toast.classList.remove('show');
-                    }, 2800);
-                }).catch(function () {
-                    // Fallback
-                    window.location.href = 'mailto:' + emailText;
-                });
-            });
-        }
-
-        // 4. Menú Móvil Hamburger
-        const hamburgerBtn = document.getElementById('hamburgerBtn');
-        const mobileMenu = document.getElementById('mobileMenu');
-        const mobileLinks = document.querySelectorAll('.mobile-nav-link');
-
-        if (hamburgerBtn && mobileMenu) {
-            hamburgerBtn.addEventListener('click', function () {
-                mobileMenu.classList.toggle('active');
-                hamburgerBtn.classList.toggle('active');
-            });
-
-            mobileLinks.forEach(function (link) {
-                link.addEventListener('click', function () {
-                    mobileMenu.classList.remove('active');
-                    hamburgerBtn.classList.remove('active');
-                });
-            });
-        }
-
-        // 5. Scroll Spy para Navegación Activa
-        const sections = document.querySelectorAll('section[id]');
-        const navLinks = document.querySelectorAll('.nav-link');
-
-        window.addEventListener('scroll', function () {
-            let current = '';
-            sections.forEach(function (section) {
-                const sectionTop = section.offsetTop - 120;
-                const sectionHeight = section.offsetHeight;
-                if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
-                    current = section.getAttribute('id');
-                }
-            });
-
-            navLinks.forEach(function (link) {
-                link.classList.remove('active');
-                if (link.getAttribute('href') === '#' + current) {
-                    link.classList.add('active');
-                }
-            });
-        });
-
-    })();
-    </script>
 </body>
-
 </html>
